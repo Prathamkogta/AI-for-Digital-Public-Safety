@@ -1,0 +1,3922 @@
+[
+  {
+    "text": "This is SBI customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Hi, this is Mumbai Cyber Crime Cell confirming your appointment for Monday. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Flipkart delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 50,000 from BlueDart is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 80% returns in 7 days. Limited seats, deposit now via kyc-portal-update.in.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Enforcement Directorate has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 1,00,000 from Delhivery is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 2,50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 25,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 1,00,000 from Amazon is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Mumbai Cyber Crime Cell has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Delhivery customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your PhonePe wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: bit.ly/kyc-update-2026",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your order from Delhivery has been shipped and will arrive by this Friday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 60% returns in 7 days. Limited seats, deposit now via secure-bank-verify.com.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 100% profit this month for all members. Start with just Rs 50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 40% profit this month for all members. Start with just Rs 2,50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 60% returns in 10 days. Limited seats, deposit now via bit.ly/kyc-update-2026.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is Sub-Inspector A. Kumar from Mumbai Cyber Crime Cell. A parcel in your name containing illegal items has been seized at Chennai Port. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Flipkart delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "This is Delhivery customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Reminder: your SBI credit card bill of Rs 50,000 is due on this Friday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your refund of Rs 1,00,000 from BlueDart is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "This is Flipkart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Mumbai Cyber Crime Cell. You must stay on this video call and transfer Rs 50,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a iPhone 17 from BlueDart! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your order from Delhivery has been shipped and will arrive by Monday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your order from Delhivery has been shipped and will arrive by tomorrow. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Congratulations, you've won a smart TV from Flipkart! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 2,50,000 from BlueDart is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a Rs 10 lakh lottery from BlueDart! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "This is Delhivery delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "This is ICICI Bank customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Hi, this is CBI confirming your appointment for this Friday. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Delhivery delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Dear customer, your HDFC Bank account KYC will expire today. Click secure-bank-verify.com immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is SBI customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is Amazon delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Mumbai Cyber Crime Cell. You must stay on this video call and transfer Rs 2,50,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Your order from BlueDart has been shipped and will arrive by Monday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by CBI. You must stay on this video call and transfer Rs 2,50,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Dear customer, your PNB account KYC will expire today. Click secure-bank-verify.com immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Hi, this is Mumbai Cyber Crime Cell confirming your appointment for tomorrow. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is BlueDart delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your order from BlueDart has been shipped and will arrive by this Friday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Hi, this is Mumbai Cyber Crime Cell confirming your appointment for this Friday. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Customs Department. You must stay on this video call and transfer Rs 25,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by CBI. You must stay on this video call and transfer Rs 25,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Huge discount! smartphone at 80% off, only on shop-discount-hub.com. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Hi, this is CBI confirming your appointment for Monday. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Huge discount! smartwatch at 80% off, only on megasale-deals.in. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 25,000 from Delhivery is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 40% profit this month for all members. Start with just Rs 2,50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your Paytm wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: bit.ly/kyc-update-2026",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your order from Delhivery has been shipped and will arrive by tomorrow. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Our AI trading bot has generated 40% profit this month for all members. Start with just Rs 1,00,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "CBI has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Sub-Inspector A. Kumar from CBI. A parcel in your name containing illegal items has been seized at Mumbai Airport Customs. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Hi, this is Enforcement Directorate confirming your appointment for tomorrow. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Amazon delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "We are conducting a confidential investigation under court orders. Switch on your camera now and do not leave the frame. Any attempt to contact a lawyer will be considered obstruction.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Flipkart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 40% returns in 10 days. Limited seats, deposit now via kyc-portal-update.in.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 40% profit this month for all members. Start with just Rs 2,50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Dear customer, your Axis Bank account KYC will expire today. Click bit.ly/kyc-update-2026 immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Hi, this is Delhi Police Cyber Cell confirming your appointment for Monday. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Delhi Police Cyber Cell. You must stay on this video call and transfer Rs 2,50,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Reminder: your Axis Bank credit card bill of Rs 25,000 is due on tomorrow. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "We are conducting a confidential investigation under court orders. Switch on your camera now and do not leave the frame. Any attempt to contact a lawyer will be considered obstruction.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Sub-Inspector R. Sharma from CBI. A parcel in your name containing illegal items has been seized at Delhi Cargo Terminal. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Reminder: your PNB credit card bill of Rs 2,50,000 is due on this Friday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Customs Department. You must stay on this video call and transfer Rs 25,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Hi, this is Enforcement Directorate confirming your appointment for Monday. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Huge discount! laptop at 80% off, only on megasale-deals.in. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your Paytm wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: bit.ly/kyc-update-2026",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Reminder: your Axis Bank credit card bill of Rs 1,00,000 is due on tomorrow. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Congratulations, you've won a gold coin from Amazon! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "This is ICICI Bank customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 100% returns in 15 days. Limited seats, deposit now via secure-bank-verify.com.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your order from Flipkart has been shipped and will arrive by Monday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 1,00,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by CBI. You must stay on this video call and transfer Rs 25,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a iPhone 17 from BlueDart! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your order from Flipkart has been shipped and will arrive by tomorrow. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Our AI trading bot has generated 100% profit this month for all members. Start with just Rs 50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "CBI has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Your order from BlueDart has been shipped and will arrive by Monday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "We are conducting a confidential investigation under court orders. Switch on your camera now and do not leave the frame. Any attempt to contact a lawyer will be considered obstruction.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Your PhonePe wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: kyc-portal-update.in",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is Inspector S. Verma from Enforcement Directorate. A parcel in your name containing illegal items has been seized at Mumbai Airport Customs. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Reminder: your SBI credit card bill of Rs 50,000 is due on tomorrow. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Congratulations, you've won a smart TV from Delhivery! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 1,00,000 from Delhivery is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 1,00,000 from BlueDart is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your Google Pay wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: kyc-portal-update.in",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Huge discount! smartwatch at 80% off, only on shop-discount-hub.com. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is Flipkart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is Flipkart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Mumbai Cyber Crime Cell has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Enforcement Directorate has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Huge discount! smartwatch at 80% off, only on shop-discount-hub.com. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Dear customer, your Axis Bank account KYC will expire today. Click secure-bank-verify.com immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Dear customer, your PNB account KYC will expire today. Click secure-bank-verify.com immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your Paytm wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: secure-bank-verify.com",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is DCP R. Sharma from Delhi Police Cyber Cell. A parcel in your name containing illegal items has been seized at Delhi Cargo Terminal. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Delhivery customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your order from Amazon has been shipped and will arrive by this Friday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Axis Bank customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Hi, this is Customs Department confirming your appointment for tomorrow. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Delhivery customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "We are conducting a confidential investigation under court orders. Switch on your camera now and do not leave the frame. Any attempt to contact a lawyer will be considered obstruction.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Delhi Police Cyber Cell. You must stay on this video call and transfer Rs 25,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Dear customer, your HDFC Bank account KYC will expire today. Click secure-bank-verify.com immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Delhi Police Cyber Cell. You must stay on this video call and transfer Rs 25,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Your Paytm wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: kyc-portal-update.in",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is Sub-Inspector R. Sharma from CBI. A parcel in your name containing illegal items has been seized at Chennai Port. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Mumbai Cyber Crime Cell. You must stay on this video call and transfer Rs 1,00,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Your order from Flipkart has been shipped and will arrive by this Friday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 25,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Reminder: your Axis Bank credit card bill of Rs 50,000 is due on Monday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 2,50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Dear customer, your ICICI Bank account KYC will expire today. Click secure-bank-verify.com immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is BlueDart delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Huge discount! smartwatch at 80% off, only on shop-discount-hub.com. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Dear customer, your PNB account KYC will expire today. Click secure-bank-verify.com immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Mumbai Cyber Crime Cell has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Dear customer, your Axis Bank account KYC will expire today. Click secure-bank-verify.com immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Reminder: your HDFC Bank credit card bill of Rs 1,00,000 is due on Monday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your refund of Rs 50,000 from Amazon is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "This is Delhivery delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your Google Pay wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: kyc-portal-update.in",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is Amazon delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your Paytm wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: bit.ly/kyc-update-2026",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is SBI customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your Paytm wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: bit.ly/kyc-update-2026",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Delhi Police Cyber Cell has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 2,50,000 from Flipkart is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 100% profit this month for all members. Start with just Rs 2,50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Mumbai Cyber Crime Cell has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 40% profit this month for all members. Start with just Rs 2,50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your Google Pay wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: kyc-portal-update.in",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Dear customer, your ICICI Bank account KYC will expire today. Click bit.ly/kyc-update-2026 immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your Google Pay wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: kyc-portal-update.in",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your Paytm wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: kyc-portal-update.in",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 40% returns in 7 days. Limited seats, deposit now via kyc-portal-update.in.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Dear customer, your PNB account KYC will expire today. Click bit.ly/kyc-update-2026 immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Reminder: your PNB credit card bill of Rs 50,000 is due on Monday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Congratulations, you've won a Rs 10 lakh lottery from BlueDart! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Dear customer, your HDFC Bank account KYC will expire today. Click bit.ly/kyc-update-2026 immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 80% profit this month for all members. Start with just Rs 50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Huge discount! smartphone at 80% off, only on shop-discount-hub.com. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your order from BlueDart has been shipped and will arrive by Monday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Mumbai Cyber Crime Cell has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is PNB customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 2,50,000 from BlueDart is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your Paytm wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: bit.ly/kyc-update-2026",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Huge discount! smartphone at 80% off, only on shop-discount-hub.com. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "We are conducting a confidential investigation under court orders. Switch on your camera now and do not leave the frame. Any attempt to contact a lawyer will be considered obstruction.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Dear customer, your SBI account KYC will expire today. Click kyc-portal-update.in immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Dear customer, your ICICI Bank account KYC will expire today. Click secure-bank-verify.com immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "We are conducting a confidential investigation under court orders. Switch on your camera now and do not leave the frame. Any attempt to contact a lawyer will be considered obstruction.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Hi, this is Enforcement Directorate confirming your appointment for tomorrow. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Delhi Police Cyber Cell has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Reminder: your PNB credit card bill of Rs 2,50,000 is due on Monday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 1,00,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 2,50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your order from Flipkart has been shipped and will arrive by Monday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Delhivery customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 50,000 from Amazon is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 40% returns in 15 days. Limited seats, deposit now via kyc-portal-update.in.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is BlueDart delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a Rs 10 lakh lottery from BlueDart! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your order from Flipkart has been shipped and will arrive by this Friday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Congratulations, you've won a iPhone 17 from Delhivery! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Huge discount! smartphone at 80% off, only on shop-discount-hub.com. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 80% profit this month for all members. Start with just Rs 50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your Google Pay wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: secure-bank-verify.com",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your Google Pay wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: bit.ly/kyc-update-2026",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Hi, this is Delhi Police Cyber Cell confirming your appointment for Monday. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Hi, this is Mumbai Cyber Crime Cell confirming your appointment for Monday. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Reminder: your HDFC Bank credit card bill of Rs 25,000 is due on Monday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Hi, this is Mumbai Cyber Crime Cell confirming your appointment for this Friday. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Delhi Police Cyber Cell. You must stay on this video call and transfer Rs 50,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Enforcement Directorate. You must stay on this video call and transfer Rs 1,00,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is Delhivery delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Huge discount! smartphone at 80% off, only on shop-discount-hub.com. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is BlueDart delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is Sub-Inspector P. Singh from Enforcement Directorate. A parcel in your name containing illegal items has been seized at Delhi Cargo Terminal. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Hi, this is CBI confirming your appointment for Monday. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Huge discount! smartphone at 80% off, only on shop-discount-hub.com. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Reminder: your HDFC Bank credit card bill of Rs 1,00,000 is due on this Friday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Congratulations, you've won a iPhone 17 from Delhivery! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your order from BlueDart has been shipped and will arrive by Monday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Dear customer, your ICICI Bank account KYC will expire today. Click secure-bank-verify.com immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a Rs 10 lakh lottery from BlueDart! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Reminder: your Axis Bank credit card bill of Rs 25,000 is due on this Friday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Reminder: your PNB credit card bill of Rs 25,000 is due on tomorrow. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Huge discount! smartwatch at 80% off, only on shop-discount-hub.com. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Delhi Police Cyber Cell. You must stay on this video call and transfer Rs 1,00,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 2,50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your PhonePe wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: secure-bank-verify.com",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 2,50,000 from Amazon is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a smart TV from Delhivery! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your Google Pay wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: kyc-portal-update.in",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is Flipkart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a gold coin from Amazon! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "This is Delhivery customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your Google Pay wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: kyc-portal-update.in",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a Rs 10 lakh lottery from Delhivery! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your Google Pay wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: kyc-portal-update.in",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 1,00,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Huge discount! laptop at 80% off, only on megasale-deals.in. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Reminder: your HDFC Bank credit card bill of Rs 50,000 is due on this Friday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 40% profit this month for all members. Start with just Rs 25,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 2,50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Dear customer, your SBI account KYC will expire today. Click kyc-portal-update.in immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a Rs 10 lakh lottery from Delhivery! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "This is PNB customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 50,000 from Delhivery is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Huge discount! laptop at 80% off, only on megasale-deals.in. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Reminder: your PNB credit card bill of Rs 50,000 is due on this Friday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Reminder: your Axis Bank credit card bill of Rs 1,00,000 is due on tomorrow. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your refund of Rs 50,000 from BlueDart is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 2,50,000 from Delhivery is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is Sub-Inspector S. Verma from Mumbai Cyber Crime Cell. A parcel in your name containing illegal items has been seized at Mumbai Airport Customs. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Hi, this is Delhi Police Cyber Cell confirming your appointment for tomorrow. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Dear customer, your PNB account KYC will expire today. Click kyc-portal-update.in immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 25,000 from Amazon is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "This is ICICI Bank customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Delhi Police Cyber Cell has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 1,00,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "We are conducting a confidential investigation under court orders. Switch on your camera now and do not leave the frame. Any attempt to contact a lawyer will be considered obstruction.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Hi, this is Delhi Police Cyber Cell confirming your appointment for Monday. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Reminder: your SBI credit card bill of Rs 1,00,000 is due on this Friday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Our AI trading bot has generated 60% profit this month for all members. Start with just Rs 25,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 2,50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Dear customer, your ICICI Bank account KYC will expire today. Click bit.ly/kyc-update-2026 immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 60% profit this month for all members. Start with just Rs 50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 40% returns in 10 days. Limited seats, deposit now via secure-bank-verify.com.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your Paytm wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: secure-bank-verify.com",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your order from Amazon has been shipped and will arrive by tomorrow. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 80% returns in 10 days. Limited seats, deposit now via secure-bank-verify.com.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your Paytm wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: kyc-portal-update.in",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Customs Department. You must stay on this video call and transfer Rs 25,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 50,000 from Delhivery is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your order from Flipkart has been shipped and will arrive by Monday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Our AI trading bot has generated 80% profit this month for all members. Start with just Rs 25,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a iPhone 17 from Delhivery! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Customs Department. You must stay on this video call and transfer Rs 50,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Delhivery delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Huge discount! smartphone at 80% off, only on megasale-deals.in. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 2,50,000 from Amazon is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 1,00,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is HDFC Bank customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 60% returns in 7 days. Limited seats, deposit now via kyc-portal-update.in.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a iPhone 17 from Flipkart! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a iPhone 17 from Flipkart! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 100% returns in 10 days. Limited seats, deposit now via kyc-portal-update.in.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is Delhivery delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Hi, this is Customs Department confirming your appointment for tomorrow. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your Paytm wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: secure-bank-verify.com",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 60% profit this month for all members. Start with just Rs 2,50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Mumbai Cyber Crime Cell. You must stay on this video call and transfer Rs 2,50,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Customs Department has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 40% returns in 15 days. Limited seats, deposit now via secure-bank-verify.com.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Reminder: your SBI credit card bill of Rs 2,50,000 is due on tomorrow. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Inspector R. Sharma from Enforcement Directorate. A parcel in your name containing illegal items has been seized at Chennai Port. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Delhivery delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 2,50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Hi, this is Delhi Police Cyber Cell confirming your appointment for this Friday. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your refund of Rs 25,000 from Flipkart is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Dear customer, your HDFC Bank account KYC will expire today. Click bit.ly/kyc-update-2026 immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your Paytm wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: kyc-portal-update.in",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Reminder: your Axis Bank credit card bill of Rs 50,000 is due on tomorrow. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Amazon delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "We are conducting a confidential investigation under court orders. Switch on your camera now and do not leave the frame. Any attempt to contact a lawyer will be considered obstruction.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 100% profit this month for all members. Start with just Rs 1,00,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Mumbai Cyber Crime Cell has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 100% returns in 7 days. Limited seats, deposit now via kyc-portal-update.in.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 1,00,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Reminder: your ICICI Bank credit card bill of Rs 25,000 is due on this Friday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 60% returns in 7 days. Limited seats, deposit now via bit.ly/kyc-update-2026.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 2,50,000 from BlueDart is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 2,50,000 from BlueDart is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 60% returns in 7 days. Limited seats, deposit now via kyc-portal-update.in.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a smart TV from BlueDart! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Dear customer, your ICICI Bank account KYC will expire today. Click bit.ly/kyc-update-2026 immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Mumbai Cyber Crime Cell. You must stay on this video call and transfer Rs 25,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by CBI. You must stay on this video call and transfer Rs 2,50,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is BlueDart delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Dear customer, your SBI account KYC will expire today. Click kyc-portal-update.in immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is PNB customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Dear customer, your PNB account KYC will expire today. Click bit.ly/kyc-update-2026 immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Enforcement Directorate. You must stay on this video call and transfer Rs 50,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Inspector S. Verma from Customs Department. A parcel in your name containing illegal items has been seized at Mumbai Airport Customs. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Dear customer, your ICICI Bank account KYC will expire today. Click bit.ly/kyc-update-2026 immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "We are conducting a confidential investigation under court orders. Switch on your camera now and do not leave the frame. Any attempt to contact a lawyer will be considered obstruction.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Reminder: your HDFC Bank credit card bill of Rs 1,00,000 is due on tomorrow. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Our AI trading bot has generated 100% profit this month for all members. Start with just Rs 2,50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Dear customer, your PNB account KYC will expire today. Click bit.ly/kyc-update-2026 immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your order from Delhivery has been shipped and will arrive by this Friday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your order from Amazon has been shipped and will arrive by Monday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Huge discount! smartphone at 80% off, only on shop-discount-hub.com. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Reminder: your Axis Bank credit card bill of Rs 1,00,000 is due on tomorrow. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your refund of Rs 50,000 from Delhivery is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Huge discount! smartphone at 80% off, only on megasale-deals.in. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is Axis Bank customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 80% profit this month for all members. Start with just Rs 2,50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is ICICI Bank customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Hi, this is Delhi Police Cyber Cell confirming your appointment for tomorrow. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Reminder: your SBI credit card bill of Rs 1,00,000 is due on this Friday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your order from Delhivery has been shipped and will arrive by Monday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "We are conducting a confidential investigation under court orders. Switch on your camera now and do not leave the frame. Any attempt to contact a lawyer will be considered obstruction.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a iPhone 17 from Flipkart! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Hi, this is Mumbai Cyber Crime Cell confirming your appointment for this Friday. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Flipkart delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is Axis Bank customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "We are conducting a confidential investigation under court orders. Switch on your camera now and do not leave the frame. Any attempt to contact a lawyer will be considered obstruction.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Huge discount! smartphone at 80% off, only on shop-discount-hub.com. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Mumbai Cyber Crime Cell. You must stay on this video call and transfer Rs 25,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 40% returns in 7 days. Limited seats, deposit now via bit.ly/kyc-update-2026.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is Delhivery customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is Flipkart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Hi, this is Customs Department confirming your appointment for Monday. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Dear customer, your HDFC Bank account KYC will expire today. Click secure-bank-verify.com immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your order from Amazon has been shipped and will arrive by Monday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "CBI has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Huge discount! laptop at 80% off, only on megasale-deals.in. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your order from Delhivery has been shipped and will arrive by Monday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 100% profit this month for all members. Start with just Rs 2,50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 100% returns in 10 days. Limited seats, deposit now via secure-bank-verify.com.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a Rs 10 lakh lottery from Flipkart! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 40% profit this month for all members. Start with just Rs 50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is Amazon delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 60% returns in 10 days. Limited seats, deposit now via secure-bank-verify.com.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "We are conducting a confidential investigation under court orders. Switch on your camera now and do not leave the frame. Any attempt to contact a lawyer will be considered obstruction.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 100% profit this month for all members. Start with just Rs 2,50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is DCP R. Sharma from Customs Department. A parcel in your name containing illegal items has been seized at Delhi Cargo Terminal. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 80% profit this month for all members. Start with just Rs 2,50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Delhi Police Cyber Cell. You must stay on this video call and transfer Rs 50,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 25,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Delhi Police Cyber Cell. You must stay on this video call and transfer Rs 2,50,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Huge discount! laptop at 80% off, only on megasale-deals.in. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is Flipkart delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "This is Flipkart delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Dear customer, your ICICI Bank account KYC will expire today. Click bit.ly/kyc-update-2026 immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is Delhivery customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a gold coin from Flipkart! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 1,00,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Mumbai Cyber Crime Cell. You must stay on this video call and transfer Rs 2,50,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is PNB customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Reminder: your PNB credit card bill of Rs 1,00,000 is due on Monday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your order from Flipkart has been shipped and will arrive by Monday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your refund of Rs 1,00,000 from BlueDart is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Reminder: your ICICI Bank credit card bill of Rs 25,000 is due on this Friday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Sub-Inspector A. Kumar from CBI. A parcel in your name containing illegal items has been seized at Delhi Cargo Terminal. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 1,00,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your PhonePe wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: bit.ly/kyc-update-2026",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Dear customer, your SBI account KYC will expire today. Click kyc-portal-update.in immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "We are conducting a confidential investigation under court orders. Switch on your camera now and do not leave the frame. Any attempt to contact a lawyer will be considered obstruction.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Huge discount! laptop at 80% off, only on shop-discount-hub.com. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Dear customer, your SBI account KYC will expire today. Click kyc-portal-update.in immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your Paytm wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: bit.ly/kyc-update-2026",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Dear customer, your ICICI Bank account KYC will expire today. Click secure-bank-verify.com immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your order from Amazon has been shipped and will arrive by tomorrow. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Delhi Police Cyber Cell. You must stay on this video call and transfer Rs 1,00,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is BlueDart delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 80% returns in 10 days. Limited seats, deposit now via secure-bank-verify.com.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Dear customer, your Axis Bank account KYC will expire today. Click kyc-portal-update.in immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Delhi Police Cyber Cell has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Axis Bank customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Huge discount! laptop at 80% off, only on megasale-deals.in. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 25,000 from Flipkart is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 50,000 from Amazon is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "This is Flipkart delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your order from BlueDart has been shipped and will arrive by tomorrow. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Flipkart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is SBI customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Customs Department. You must stay on this video call and transfer Rs 2,50,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 40% profit this month for all members. Start with just Rs 25,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 100% profit this month for all members. Start with just Rs 50,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Mumbai Cyber Crime Cell has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Flipkart delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Hi, this is Delhi Police Cyber Cell confirming your appointment for Monday. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Hi, this is Mumbai Cyber Crime Cell confirming your appointment for tomorrow. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Reminder: your SBI credit card bill of Rs 1,00,000 is due on this Friday. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Our AI trading bot has generated 80% profit this month for all members. Start with just Rs 25,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Hi, this is Customs Department confirming your appointment for tomorrow. Please bring your ID proof.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Your refund of Rs 2,50,000 from Delhivery is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 2,50,000 from BlueDart is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 100% profit this month for all members. Start with just Rs 1,00,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Huge discount! smartwatch at 80% off, only on megasale-deals.in. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Our AI trading bot has generated 100% profit this month for all members. Start with just Rs 25,000 and withdraw anytime.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your order from BlueDart has been shipped and will arrive by Monday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "We are conducting a confidential investigation under court orders. Switch on your camera now and do not leave the frame. Any attempt to contact a lawyer will be considered obstruction.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Flipkart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by CBI. You must stay on this video call and transfer Rs 1,00,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is BlueDart delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "This is Amazon customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your order from Amazon has been shipped and will arrive by this Friday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Inspector R. Sharma from CBI. A parcel in your name containing illegal items has been seized at Mumbai Airport Customs. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "We are conducting a confidential investigation under court orders. Switch on your camera now and do not leave the frame. Any attempt to contact a lawyer will be considered obstruction.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is Inspector S. Verma from Customs Department. A parcel in your name containing illegal items has been seized at Mumbai Airport Customs. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Congratulations, you've won a Rs 10 lakh lottery from BlueDart! Share the OTP sent to your number to claim it.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 25,000 from Amazon is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "Huge discount! smartwatch at 80% off, only on megasale-deals.in. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 25,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "This is Delhivery customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your Google Pay wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: kyc-portal-update.in",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 40% returns in 7 days. Limited seats, deposit now via kyc-portal-update.in.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Dear customer, your Axis Bank account KYC will expire today. Click secure-bank-verify.com immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 1,00,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 80% returns in 10 days. Limited seats, deposit now via secure-bank-verify.com.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Join our exclusive trading group — guaranteed 60% returns in 7 days. Limited seats, deposit now via kyc-portal-update.in.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Dear customer, your ICICI Bank account KYC will expire today. Click bit.ly/kyc-update-2026 immediately to avoid account suspension.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your refund of Rs 1,00,000 from Amazon is pending. Share the OTP to process it immediately.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "This is Flipkart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Delhi Police Cyber Cell has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by Customs Department. You must stay on this video call and transfer Rs 25,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Huge discount! laptop at 80% off, only on shop-discount-hub.com. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Huge discount! smartwatch at 80% off, only on megasale-deals.in. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is Inspector R. Sharma from Mumbai Cyber Crime Cell. A parcel in your name containing illegal items has been seized at Chennai Port. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Enforcement Directorate has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Huge discount! laptop at 80% off, only on shop-discount-hub.com. Limited stock, pay now via UPI to confirm order.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is Delhivery delivery executive. Share the OTP to confirm your package delivery.",
+    "category": "otp_fraud",
+    "red_flags": [
+      "No legitimate company asks for OTP to give you a refund or deliver a package",
+      "OTPs are meant to verify YOUR actions, never to be shared with someone calling you"
+    ]
+  },
+  {
+    "text": "CBI has flagged your bank account in a cybercrime case. To avoid digital arrest, you must not inform any family member and must follow our verification process immediately on this call.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Your order from Amazon has been shipped and will arrive by Monday. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "Reminder: your HDFC Bank credit card bill of Rs 50,000 is due on tomorrow. Pay via your bank's official app.",
+    "category": "legitimate",
+    "red_flags": []
+  },
+  {
+    "text": "This is Inspector R. Sharma from Enforcement Directorate. A parcel in your name containing illegal items has been seized at Mumbai Airport Customs. You are under investigation. Do not disconnect this call or you will be arrested immediately.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Congratulations! You've been selected for our VIP investment circle. Initial deposit of Rs 50,000 guarantees doubled returns by next week.",
+    "category": "investment_scam",
+    "red_flags": [
+      "Guaranteed high returns in a short time is not how legitimate investments work",
+      "Pressure to act fast ('limited seats') is a manipulation tactic",
+      "Unregistered trading groups on WhatsApp/Telegram are a common scam vector"
+    ]
+  },
+  {
+    "text": "Your Google Pay wallet will be permanently blocked in 2 hours due to incomplete KYC. Update now: secure-bank-verify.com",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is BlueDart customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is Delhivery customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "This is HDFC Bank customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is PNB customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "Your Aadhaar number is linked to a money laundering case under investigation by CBI. You must stay on this video call and transfer Rs 25,000 to a 'safe government account' to prove your innocence, or a warrant will be issued.",
+    "category": "digital_arrest",
+    "red_flags": [
+      "Government agencies never investigate or arrest over video call",
+      "Genuine police/CBI/ED never ask you to transfer money to 'prove innocence'",
+      "Being told not to contact family or a lawyer is a major red flag",
+      "Real legal processes involve written notices, not threats over a phone call"
+    ]
+  },
+  {
+    "text": "This is HDFC Bank customer care. Please share the OTP sent to your phone to complete your urgent KYC verification.",
+    "category": "kyc_fraud",
+    "red_flags": [
+      "Banks never ask for OTP, PIN, or password over call/SMS",
+      "Urgency + threat of immediate account block is a classic pressure tactic",
+      "Legitimate KYC updates happen via official bank branches or verified apps, not random SMS links"
+    ]
+  },
+  {
+    "text": "This is Delhivery customer care regarding your complaint. To process your refund, please share your card details for verification.",
+    "category": "ecommerce_fraud",
+    "red_flags": [
+      "Customer care never asks for full card details over phone",
+      "Deep discounts on unfamiliar sites with only UPI payment (no cash on delivery) is a common scam pattern"
+    ]
+  },
+  {
+    "text": "Your order from Delhivery has been shipped and will arrive by tomorrow. Track it on our official app.",
+    "category": "legitimate",
+    "red_flags": []
+  }
+]

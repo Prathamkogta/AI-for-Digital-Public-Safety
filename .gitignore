@@ -1,0 +1,68 @@
+# Python System & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.manifest
+*.spec
+
+# Virtual Environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook & Checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# IDE and Editor configs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Large datasets (ignore image dataset folders)
+counterfeit-detector/data/Final Currency/
+counterfeit-detector/data/Indian currency dataset v1/
+counterfeit-detector/data/currency_clean/
+counterfeit-detector/data/side_detector/
+counterfeit-detector/data/yolo_dataset_final/
+counterfeit-detector/data/yolo_dataset_v2/
+
+# Heavy model files (weights)
+*.pt
+*.safetensors
+*.bin
+counterfeit-detector/models/yolo_runs/
+counterfeit-detector/models/yolo_final/
+fraud-shield/models/checkpoints/
+fraud-shield/models/scam_classifier_final/
+
+# Agent configuration / IDE files
+.gemini/
+.agents/

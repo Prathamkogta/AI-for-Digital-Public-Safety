@@ -1,0 +1,650 @@
+[
+  {
+    "text": "SEBI registered advisor sharing free stock tips this week only. Last month our members got 120% return on options. Join WhatsApp group to receive daily alerts.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Amazon refund initiated: Rs 3,899 will be credited for your cancelled order. Our payment team needs OTP verification to process. Share OTP now.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "You won Rs 10L in SBI lucky draw. Share OTP: XXXXXX to claim. Valid 10 mins only.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "This is SBI customer care calling. We are processing your urgent KYC update. Please share the OTP sent to your registered mobile number to complete the process.",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Your Ola ride is starting. Driver: Rajesh K. Vehicle: MH-01-AB-1234. Share trip for safety. Need help? Call 9XXXXXXXX.",
+    "category": "legitimate"
+  },
+  {
+    "text": "Your number won Rs 5 lakh in BSNL silver jubilee lottery. Claim your prize by sharing the verification OTP with our representative within 10 minutes.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Work from home: Sell Amazon products. Earn Rs 1,000/day. Register fee Rs 999 only.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "You are being monitored by the Cyber Crime Branch. Your IP address has been traced to illegal online activity. Stay on this call or we will send officers to your home address immediately.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Your SBI account XX1234 has been credited with Rs 15,000 on 16-Jul-2026. Available balance: Rs 47,230. If not done by you, call 1800-11-2211.",
+    "category": "legitimate"
+  },
+  {
+    "text": "Register on ProfitMaxIndia.com — India's fastest growing investment platform. 25% monthly returns on cryptocurrency investments. Your funds are fully insured.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "I am advocate Sharma calling on behalf of the investigating officer. Your name appears in a serious fraud case. My client the CBI officer wants to give you a chance to clear your name on a confidential video call before the arrest warrant is executed tomorrow morning.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Paytm: Rs 450 has been deducted from your wallet for Swiggy order #SW2847. Remaining balance: Rs 1,230.",
+    "category": "legitimate"
+  },
+  {
+    "text": "SBI branch appointment confirmed for 20-Jul-2026 at 2:00 PM for account-related service. Carry original Aadhaar and PAN card.",
+    "category": "legitimate"
+  },
+  {
+    "text": "Sir, yeh bahut serious matter hai. Aapke account se suspicious transactions hue hain. Abhi humara officer aapko video call karega, please receive karna.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Your international parcel from USA has arrived at customs. Share OTP for digital clearance verification. Parcel will be released in 24 hours after verification.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "You have an unclaimed Swiggy voucher worth Rs 500. Click swiggy-voucher-claim.in to redeem. Valid today only. Enter your UPI ID to receive the discount.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "This is a notice from the Cyber Crime Cell, Mumbai. Your mobile number has been used to send fraudulent messages. You must appear before our officer on video call immediately or face arrest.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Yeh Cyber Crime Cell se call hai. Aapka mobile number fraud mein use hua hai. Video call pe officer se baat karo warna FIR hogi.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "SBI: KYC expired. Account blocked in 2hrs. Update: sbi-urgent-kyc.com",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Meesho special: Earn Rs 200 cashback on next order. Enter your bank details at meesho-cashback.in to receive the amount directly.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "Your Paytm KYC has expired. Your wallet limit will be reduced to Rs 0 by midnight. Complete full KYC now: paytm-kyc-verify.in",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Meri sister ne is crypto group join kiya. 2 mahine mein Rs 1 lakh se Rs 1.8 lakh ho gaya. Ab main bhi invest kar raha hoon. Join karega?",
+    "category": "investment_scam"
+  },
+  {
+    "text": "SALE: PS5 at Rs 12,000. Genuine. Advance Rs 2000 via Paytm. DM for details.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "Amazon delivery: Your package is 10 minutes away. Our app requires OTP verification to hand over the parcel to you. OTP has been sent to your number.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Your bank account ending 7823 has been flagged for suspicious transactions linked to a hawala network. This is Sub-Inspector Rajan from ED. Do not disconnect or we will be forced to take legal action.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Hum Supreme Court ke order pe call kar rahe hain. Aap ka naam accused list mein hai. Kisi lawyer ya family member ko inform mat karna is case ke baare mein.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Mutual fund alternative: Our scheme gives 3x the returns of any mutual fund with zero market risk. Offer open only this week. Minimum Rs 15,000.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Work from home opportunity with Myntra. Buy products at wholesale price, sell at retail, keep the profit. Registration fee Rs 1,500 via UPI. Guaranteed Rs 30,000 monthly.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "I was struggling financially 6 months ago. Then I joined this investment group and made Rs 3.5 lakhs in 90 days. My mentor taught me everything. I can add you to the group.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "One-time password for your net banking login is 472910. This was requested from your device. If this was not you, call your bank immediately.",
+    "category": "legitimate"
+  },
+  {
+    "text": "Your bank has sent an OTP for your own UPI transaction. This is a legitimate OTP generated by your own request. Never share this with anyone else.",
+    "category": "legitimate"
+  },
+  {
+    "text": "Swiggy: Your order from Dominos has been picked up. Estimated delivery: 25-30 minutes. Track: swiggy.com/track/ORDER123",
+    "category": "legitimate"
+  },
+  {
+    "text": "MEGA SALE: iPhone 17 Pro at Rs 12,999 only. Original sealed box. COD not available — UPI payment only. Limited stock. Order at iphone-flash-sale.in",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "This is an automated notice from the Supreme Court of India. A case has been filed against your mobile number for cybercrime. Press 1 to speak with the investigating officer immediately.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Aapka Amazon refund process ho raha hai. OTP batao toh 2 minute mein paisa account mein aa jayega.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Paytm KYC expiry alert. Wallet limit Rs 0 from midnight. Click: paytm-rekyc.com",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Dear SBI customer, your KYC documents have expired. Your account will be blocked within 24 hours. Update immediately: sbi-kyc-update.in",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "This trading system shuts down for new members in 48 hours. We are capping at 200 investors. Current members averaging Rs 40,000 per month passive income. Join before it closes.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Sir, please understand this is extremely serious. The Supreme Court has issued a suo-motu notice against your mobile number. You must not share this information with family members during the inquiry.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Yeh Amazon customer care se bol raha hoon. Aapka parcel lost hua. Refund ke liye card number aur OTP chahiye.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "HDFC: Your a/c will be suspended. Complete KYC: hdfc-kyc-now.in OTP required.",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Hello, I am calling from HDFC Bank KYC department. As per RBI mandate, we need to update your records. Please share the 6-digit OTP you just received.",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Gold investment scheme: We buy physical gold at wholesale and sell at retail. You invest, we manage, you earn 30% annually. Zero risk. 500 members already enrolled.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "This is your HDFC bank relationship manager. We are upgrading your account to premium. I need to verify your identity. Please share the OTP you just received.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Yeh SBI helpline se call hai. Aapka KYC pending hai. Abhi OTP batao warna account freeze ho jayega.",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "InvestSmart platform gives guaranteed 40% annual returns on your FD-like investment. Fully secured. RBI approved. Start with Rs 5,000. Withdraw principal anytime.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Swiggy refund: Your order was cancelled and Rs 450 is being refunded. Share OTP with our executive to process the refund to your original payment method.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Your Axis Bank credit card bill of Rs 12,450 is due on 25-Jul-2026. Pay now via NetBanking or NACH. Minimum due: Rs 1,245.",
+    "category": "legitimate"
+  },
+  {
+    "text": "Download TradePro India app. Our AI trading bot has generated consistent 2-3% daily returns for 8 months. 50,000 satisfied investors. Withdraw anytime to your bank.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Aap ka Aadhaar number ek money laundering case mein link hai. Hum ED se hain. Kisi ko mat batao, sirf hamare saath cooperate karo.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Congratulations! Your mobile number has won Rs 15 lakh in the Jio Lucky Draw 2026. To claim your prize, share the OTP sent to your number with our agent.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "I was skeptical too. But I started with just Rs 2,000 and saw Rs 3,400 in my account after 2 weeks. Now I invest Rs 50,000 every month. Let me add you to the group.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Flipkart refund pending Rs 2,899. Share card details to process. Call: 9XXXXXXXX",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "CBI notice: Digital arrest issued in your name. Call back immediately on this number to avoid warrant execution.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Hot IPO tip: Apply for ABC Ltd IPO with max lots. Grey market premium is already 80%. Easy listing gain. My brokerage sources confirm massive oversubscription.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Amazon winner: iPhone 17. Verify with OTP sent to your number. Call 9XXXXXXXX.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Final warning: Your SIM card will be blocked in 30 minutes due to misuse. To avoid this, you must complete video verification with our officer. Do not share this call with anyone.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Snapdeal customer support: Your order was lost in transit. We want to reship. Please confirm your address and share card details for re-verification.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "Zomato Pro membership renews on 01-Aug-2026 for Rs 199. To cancel, go to Account > Pro in the Zomato app before renewal date.",
+    "category": "legitimate"
+  },
+  {
+    "text": "Your Jio postpaid bill of Rs 899 for July 2026 is ready. Pay by 25th July to avoid late fee. Pay at jio.com or MyJio app.",
+    "category": "legitimate"
+  },
+  {
+    "text": "PNB customer notice: Your KYC verification is pending since 180 days. Account will be restricted from tomorrow. Visit: pnb-kyc-update.in",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "I made Rs 85,000 in 3 days following this trading system. Our AI model predicts market movements with 94% accuracy. Join the telegram group for free signals: t.me/nifty_profit_sure",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Your telecom company is refunding excess charges of Rs 1,200. OTP sent to your number. Share it with our refund processing team.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Supreme Court summons: Case no. SC/2024/789 filed against your mobile number. Appear on video immediately.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Delivery boy bol raha hoon. Aapka parcel leke aaya hoon. OTP share karo toh de sakta hoon.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "LAST 3 SPOTS: Our VIP investment circle closes tonight at midnight. Members earned 85% in Q1 2026. Initial deposit Rs 25,000. Returns in 30 days. Confirm interest now.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "RBI circular 2024/KYC/789 mandates immediate re-verification of all bank accounts. Your bank has initiated this process. Share the OTP to complete mandatory re-KYC.",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Earn by writing Google reviews. Rs 50 per review, minimum 20 reviews per day = Rs 1,000 daily. Registration Rs 500 via UPI. Work from home. Flexible hours.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "We are from the Narcotics Control Bureau. A consignment of drugs has been seized in your name at Chennai Port. You are required to stay on this call for digital verification or an FIR will be registered.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Delhivery courier update: Your shipment requires signature verification. Share the OTP sent to complete the digital signature and receive your package.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "DigiLocker document issued: Driving Licence has been added to your DigiLocker. Access at digilocker.gov.in using Aadhaar.",
+    "category": "legitimate"
+  },
+  {
+    "text": "Your BHIM UPI registration requires annual KYC renewal. Submit documents at bhim-kyc-portal.in or your UPI will be deactivated.",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Aapki EMI Rs 8,500 aaj deduct hogi auto-debit se. Account mein enough balance rakhein.",
+    "category": "legitimate"
+  },
+  {
+    "text": "Amazon: Your refund Rs 4,500 ready. Verify card details: amazon-refund-in.com",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "Congratulations! Aapka number Jio lottery mein select hua hai. Rs 10 lakh prize claim karne ke liye OTP share karo jo abhi aaya hai.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Amazon executive here. I see you raised a complaint about your order. I can process immediate refund. I just need your debit card details to initiate the reversal.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "Your PAN-Aadhaar linking has been completed successfully. Status can be checked at incometax.gov.in. No further action required.",
+    "category": "legitimate"
+  },
+  {
+    "text": "Your electricity bill refund of Rs 2,340 has been processed. Share the OTP sent to your number to credit the amount to your account within 2 minutes.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Hello, I am the legal representative assigned to your case by the court. The arrest warrant has been stayed temporarily but you must appear on video call with the officer within the hour or the stay will be vacated.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Flash deal: Apple Watch Series 10 at Rs 3,499. Genuine product. Shipping charges Rs 200. Pay via Google Pay. Delivery in 3 days. Only 5 left.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "Good afternoon. I am calling from the National Cyber Crime Reporting Portal on behalf of the investigating officer. Sir, your digital footprint has been found at a crime scene. We need to verify your identity on video call immediately.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Zomato Gold membership free for 6 months. Claim at zomato-gold-free.com. Enter your PhonePe number to activate. Offer expires in 2 hours.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "This is a legal summons from the Economic Offences Wing. You have been named as an accused in a money laundering case. Failure to respond will result in non-bailable warrant being issued.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Join India's top trading signal group. 200+ pips daily guaranteed. Only Rs 999/month. First week free. Telegram: @signalsproindia",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Your Axis Bank account has been flagged for KYC non-compliance. To avoid debit freeze, complete verification at axis-kyc-portal.net within 48 hours.",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Flash sale: Samsung phone sirf Rs 5,999. Advance Rs 500 UPI se karo. 2 din mein delivery. Sirf 10 pieces bache hain.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "Amazon affiliate reseller program: Earn 40% profit on each product sold. One-time registration Rs 2,000. Products at below-market prices provided. Join today.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "Paytm se urgent notice: Aapki KYC 2 ghante mein expire hogi. Wallet suspend na ho isliye abhi complete karo.",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Hello, am I speaking with the account holder? This is officer Singh from the Enforcement Directorate calling regarding case number ED/2024/CY/8823. Sir, this is a very serious matter. A parcel containing fake currency was seized in your name at the airport.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "You missed a call from our prize notification team. Call back at 9XXXXXXXX with the OTP sent to claim your Rs 2 lakh reward within 30 minutes.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Crypto investment opportunity. Daily 2% guaranteed. Withdraw anytime. 6 months track record. Minimum Rs 10,000. WhatsApp: 9XXXXXXXXX",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Hello, this is Flipkart customer care calling about your recent complaint. We will process your refund directly. Please share your card number and CVV for verification.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "Please share the OTP for logging into your account on the new device. This OTP was requested by you at 3:45 PM. If not you, change your password immediately.",
+    "category": "legitimate"
+  },
+  {
+    "text": "Laptop sale: Dell XPS 13 at Rs 18,500. Original with box and warranty. Only 3 left. NEFT/UPI only. No COD. Fast delivery. WhatsApp: 9XXXXXXXX",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "Bhai, iPhone 15 mil raha hai sirf Rs 11,000 mein. Original sealed. Sirf UPI se payment karo. COD nahi hai. Interested ho toh WhatsApp karo.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "Your credit card limit is being increased to Rs 5 lakh as per your request. Final verification requires OTP confirmation. Please share the OTP.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Factory outlet sale: All brand shoes at 90% off. Nike, Adidas, Puma original pairs. Pay Rs 999 advance via UPI to book. Cash on delivery available post-booking.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "Your UPI cashback of Rs 599 has been approved. To receive it, share the OTP that was sent to your registered number with our cashback team.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "SBI debit card upgrade process is underway. Our backend team needs OTP confirmation from you to activate your new contactless card. Share the OTP.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "FIR registered against your account. Stay available for video verification. Do not contact anyone.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "You have been selected as the winner of Amazon Great India Festival lucky draw. Prize: iPhone 17 Pro. Share OTP received on your mobile to process your claim.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "This is Myntra returns team. Your return request is approved. To refund Rs 2,499 to your account, please share your card number and OTP with me.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "Voter ID card dispatch update: Your EPIC card has been dispatched via India Post. Tracking: IN123456789IN. Delivery in 5-7 days.",
+    "category": "legitimate"
+  },
+  {
+    "text": "Income Tax refund Rs 8,450 is pending in your account. IT department needs your OTP verification to release the amount. Share the OTP you just received.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "This call is from the Interpol liaison office in India. Your name has come up in an international money laundering investigation. Our officer needs to do a video call with you immediately. Please keep this completely confidential.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Guaranteed profit trading ka secret method sikhao. Sirf WhatsApp group join karo. Daily tips milenge. Last week 8 members ne Rs 50,000+ kamaya.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Aapka SBI account KYC expire ho gaya hai. Kal se account band ho jayega. Abhi update karo: sbi-kyc-link.com",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Earn Rs 5,000 daily from home using our trading app. No experience needed. Guaranteed income. Join: t.me/earnhomeIndia",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Rs 1 lakh investment = Rs 1.4 lakh in 30 days. Fixed returns, no risk. Limited investors only. Reply YES to know more.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Refund Rs 4,299 ready. Share OTP for instant credit. Agent: 9XXXXXXXX",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "ICICI Bank: Your internet banking access will be disabled in 2 hours due to KYC expiry. Update your details: icici-kyc-secure.com",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Aapka PhonePe transaction successful hua. Rs 500 Ramesh ko bheja gaya. Transaction ID: TXN2847XYZ.",
+    "category": "legitimate"
+  },
+  {
+    "text": "URGENT: CBI has issued a warrant in your name. You are under digital arrest. Do not call anyone, do not move from where you are. Our officer will video call you in 2 minutes.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Flipkart wale ne refund dena hai. Card details do toh abhi credit kar deta hoon Rs 3,200.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "Namaste, main CBI se bol raha hoon. Aapke naam pe ek parcel pakda gaya hai jisme illegal items hain. Aapko abhi video call pe aana hoga warna arrest warrant issue hoga.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "My cousin referred me to this scheme. I invested Rs 50,000 and got Rs 80,000 back in 45 days. The company is registered and has been operating since 2019. Interested?",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Pan-Aadhaar linking deadline extended. Complete your bank KYC with Aadhaar now to avoid account suspension: pan-aadhaar-kyc.com",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Bluedart delivery executive calling. I have a package for you but cannot locate your building. Share the OTP I just sent so I can unlock the parcel locker at your address.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Sir, this is Officer Mehta from CBI Special Branch. Your Aadhaar is linked to 14 fake bank accounts used in a Rs 2 crore fraud. You must cooperate with our digital verification process right now.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Income tax refund ready hai. Sirf OTP verify karo toh turant account mein aa jayega Rs 7,500.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "HDFC Bank Alert: Your account access will be suspended due to incomplete KYC. Click here to update: hdfc-secure-kyc.com. Helpline: 1800-XXX-XXXX",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "INSIDER TIP: Buy 500 shares of XYZ company before Thursday. Major announcement coming. I have reliable source from company management. This will 3x in one week guaranteed.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Your Paytm account is being upgraded. Our representative will guide you through KYC. Please share the verification code sent to your number now.",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Part time job: Rate products on Amazon from home. Earn Rs 500-2000 per day. Minimum 2 hours daily. Registration deposit Rs 1,000 refundable. Reply to join.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "This is ICICI Bank calling regarding your account security. We need to verify your identity for KYC compliance. The OTP has been sent. Please share it with me.",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "This is your LAST CHANCE before arrest. Our records show you transferred Rs 85,000 to a terror-linked account last Tuesday. Verify your innocence on this video call NOW.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "HDFC Bank alert: Aapka account KYC ke liye verify nahi hua hai. OTP share karo verification ke liye.",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "IRCTC: Your booking confirmation for train 12951 on 20-Jul-2026 is successful. PNR: 8234XXXXX. Download ticket from IRCTC app.",
+    "category": "legitimate"
+  },
+  {
+    "text": "HR Update: Your leave application for 21-22 July 2026 has been approved by your manager. Leave balance updated in the portal.",
+    "category": "legitimate"
+  },
+  {
+    "text": "Flipkart Big Billion Day lucky winner: You have won a 65-inch Smart TV worth Rs 89,000. OTP sent to your number. Share it with our delivery coordinator to schedule delivery.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Your ITR for AY 2025-26 has been processed. Refund of Rs 4,500 will be credited to your registered bank account within 7 working days.",
+    "category": "legitimate"
+  },
+  {
+    "text": "PhonePe Alert: Your account is at risk of suspension. Complete re-KYC at: phonepe-kyc-update.com to continue using UPI services.",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "HDFC Bank: OTP for your UPI transaction of Rs 2,500 to Zomato is 847293. Valid for 10 minutes. Never share this OTP with anyone.",
+    "category": "legitimate"
+  },
+  {
+    "text": "KBC Season 17 select: Your number has been chosen for Rs 25 lakh prize. Share the OTP to verify your eligibility and proceed to next round.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Your car service appointment at Maruti Service is confirmed for 19-Jul-2026 at 9:00 AM. Bring your vehicle RC and previous service records.",
+    "category": "legitimate"
+  },
+  {
+    "text": "Google Pay security alert: We have detected suspicious activity on your account. Verify your KYC at pay.google-secure-india.com to restore full access.",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "I am calling from the Central Bureau of Investigation. We have intercepted a parcel at IGI Airport containing illegal narcotics registered under your Aadhaar number 4523. This is your final warning before we issue an arrest warrant.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Yaar, stock market mein risk mat le. Hamara guaranteed scheme hai. 35% return milega har mahine. Sirf Rs 20,000 se shuru kar.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Clearance: Samsung Galaxy S25 at Rs 8,999. Box opened for demo, all accessories included. Advance of Rs 2,000 via PhonePe to confirm order. Limited pieces.",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "URGENT: Bank account debit freeze in 1 hour. KYC update: bank-secure-kyc.in",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "KBC prize pending. OTP verification required. Call us now with your OTP.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Your salary of Rs 58,000 has been credited to your account ending 4521 by your employer on 01-Jul-2026.",
+    "category": "legitimate"
+  },
+  {
+    "text": "This is the Reserve Bank of India calling. As per new digital banking regulations effective today, all account holders must complete re-KYC. Our representative will guide you. Please share the OTP sent to your number.",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Amazon: Your order for boAt Airdopes 141 has been shipped. Expected delivery: 17-Jul-2026. Track: amazon.in/orders",
+    "category": "legitimate"
+  },
+  {
+    "text": "Swiggy update: Aapka order ready hai. Delivery 20-25 minute mein aayega. Driver aapke paas pahunch raha hai.",
+    "category": "legitimate"
+  },
+  {
+    "text": "iPhone 16 @ Rs 9,999. Sealed box. UPI only. WhatsApp: 9XXXXXXXX. Limited stock!",
+    "category": "ecommerce_fraud"
+  },
+  {
+    "text": "Join our exclusive Nifty Options trading group. Our algorithm has given 89% accurate signals this month. Members earned average 45% returns. Limited seats: wa.me/919XXXXXXXX",
+    "category": "investment_scam"
+  },
+  {
+    "text": "UPI services suspended due to incomplete KYC. Restore now: upi-kyc-india.com",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Sir, please do not panic. I am calling to help you. The CBI has registered a case using your Aadhaar details. If you cooperate with our video verification in the next 15 minutes, we can close this case without any charges.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Madam, I am calling from Delhi Cyber Police. Your WhatsApp account was used to circulate obscene content. We have a court order. Do not inform anyone or you will be charged with obstruction.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Your telecom connection is being suspended by TRAI due to involvement in a cybercrime case. To prevent disconnection, speak to our officer on video call within 10 minutes.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Delivery OTP needed for parcel release. Share 6-digit code with executive.",
+    "category": "otp_fraud"
+  },
+  {
+    "text": "Reminder: Your Apollo Hospitals appointment with Dr. Sharma is scheduled for 18-Jul-2026 at 11:00 AM. OPD No. 4, Ground Floor. Carry previous reports.",
+    "category": "legitimate"
+  },
+  {
+    "text": "Is this the registered mobile number holder? We are from TRAI cybersecurity division. Your number has been blacklisted for sending 847 fraudulent messages. To appeal this decision, you must verify your identity with our officer.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "ICICI Bank: Your fixed deposit of Rs 1,00,000 has matured today. Renewal instructions sent to your registered email. Visit branch for options.",
+    "category": "legitimate"
+  },
+  {
+    "text": "LEGAL NOTICE: Your Aadhaar linked to cybercrime. ED officer will video call within 5 mins. Do NOT disconnect.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Kotak Mahindra Bank: Annual KYC update mandatory by today. Failure to update will result in account suspension. Update now: kotak-kyc-renewal.com",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Your Aadhaar has not been linked to your bank account. RBI regulation requires mandatory linking by this month. Click here to link: aadhaar-bank-link.in or visit branch.",
+    "category": "kyc_fraud"
+  },
+  {
+    "text": "Crypto arbitrage opportunity: Buy Bitcoin on one exchange, sell on another for guaranteed 3-5% daily profit. Our bot does it automatically. Minimum investment Rs 10,000.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "Bhai, ek bahut bada opportunity hai. Yeh trading group mein sirf 10 log aur le rahe hain. Last month 3 lakhs ki kamai hui mere ko. Tu bhi join kar.",
+    "category": "investment_scam"
+  },
+  {
+    "text": "This call is being recorded by the Enforcement Directorate. Your PAN card has been used to file fraudulent ITR returns. To avoid immediate arrest, you must stay on this video call.",
+    "category": "digital_arrest"
+  },
+  {
+    "text": "Urgent: Narcotics parcel seized under your name at Delhi airport. Call CBI officer now to avoid arrest.",
+    "category": "digital_arrest"
+  }
+]
